@@ -17,7 +17,7 @@
 #	You should have received a copy of the GNU General Public License
 #	along with PyTune.  If not, see <http://www.gnu.org/licenses/>.
 
-import functions
+import pytune.functions
 
 cdef tuple _noteNames = ("A", "A#", "B", "C", "C#", "D", "D#", "E", "F", "F#", "G", "G#")
 

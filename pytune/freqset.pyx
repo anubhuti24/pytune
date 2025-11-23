@@ -17,7 +17,7 @@
 #	You should have received a copy of the GNU General Public License
 #	along with PyTune.  If not, see <http://www.gnu.org/licenses/>.
 
-import functions
+import pytune.functions
 import numpy
 
 def fromWave(wave):
@@ -30,7 +30,7 @@ def fromWave(wave):
 	cdef list freqweights
 	
 	# Combine these two
-	freqweights = zip(freqsl, weight)
+	freqweights = list(zip(freqsl, weight))
 	
 	# Sort this to quickly filter out duplicates
 	freqweights = sorted(freqweights, key=lambda x: x[0])
