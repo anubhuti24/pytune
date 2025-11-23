@@ -17,8 +17,8 @@
 #	You should have received a copy of the GNU General Public License
 #	along with PyTune.  If not, see <http://www.gnu.org/licenses/>.
 
-import functions
-import notefinder
+import pytune.functions
+import pytune.notefinder
 
 def fromFreqSet(list freqSet):
 	# Find note names
@@ -42,7 +42,7 @@ cdef list _findNoteNames(freqSet):
 	cdef str noteName
 	
 	for freq, weight in freqSet:
-		noteName = notefinder.findNoteName(freq)
+		noteName = pytune.notefinder.findNoteName(freq)
 		fb.append((noteName, weight))
 	
 	return fb
